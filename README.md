@@ -53,6 +53,8 @@ The retired Ultimatum upside modifier (`MapUltimatumEnableSecondaryStats`) is no
 | Ritual: 150% increased Favours; can roll twice | Reuses `MapRitualRewardCountPct`, alongside the guaranteed Thread bonus. Displays the received aggregate percentage, without inferring roll count or source. |
 | Breach: duplicate Rare monsters from the final Hive wave or upon stabilising a Breach | Pending: no matching identifier found in the installed ExileAPI enum. |
 | Incursion: Architects gain an additional Rare companion per Incursion completed in the area | Pending: no matching identifier found in the installed ExileAPI enum. `MapIncursionArchitectsXAdditionalModsPerIncursionRoomCompleted` refers to modifiers, not companion monsters, and is not used for this outcome. |
+| Abyss: Rare Abyssal monsters have an additional Abyssal modifier | `MapAbyssRaresXAdditionalAbyssMods`; uses the existing catalogue entry. |
+| Incursion: one room contains only Architects. Defeat them all for an Itemised Temple with the current layout and randomised room tiers | `MapIncursionReplacedWithStandaloneArchitects`; pending live verification. |
 
 Pending outcomes need an updated API identifier or a captured raw numeric stat and verified mapping before they can be added safely. Repeatable outcomes use their received raw totals; the plugin does not cap values or generate bonuses from the patch notes.
 
@@ -66,7 +68,7 @@ Check an item when its Thread outcome has been confirmed. Listed entries are sta
 - [ ] The area gains additional Abyssal Pits
 - [ ] Rare monsters from Abyssal Pits spawn in pairs
 - [ ] Abyssal Pits fire mortars that spawn Bone Hoarders on impact
-- [ ] Rare monsters from Abyssal Pits gain an additional Abyssal modifier
+- [ ] Rare Abyssal monsters gain an additional Abyssal modifier
 
 ### Bestiary
 
@@ -97,7 +99,7 @@ Check an item when its Thread outcome has been confirmed. Listed entries are sta
 - [X] Blight lanes replaced by Rogue Exiles that each drop a Unique item
 - [ ] Defending the replacement Pantheon God awakens it; Blight kills improve its drops, and at least one rare is Pantheon-Touched
 - [X] Up to two lanes are Mycotic
-- [ ] Building and upgrading Blight towers is free (general tower-cost stat only; Thread mapping unconfirmed)
+- [X] Building and upgrading Blight towers is free
 
 ### Breach
 
@@ -124,6 +126,7 @@ Check an item when its Thread outcome has been confirmed. Listed entries are sta
 
 - [ ] Rooms contain a random type of Tempest (`MapIncursionContainsTempests`; pending live verification)
 - [ ] Architects have an additional Rare companion for each Incursion completed in the area (API mapping pending)
+- [ ] One room contains only Architects. Defeating them all drops an Itemised Temple with the current layout and randomised room tiers
 - [X] Doors can be golden. Opening one upgrades the tier of the connected room
 - [X] Rooms contain an object that opens all locked doors
 - [X] Rooms contain Vaal Vessels
